@@ -1,0 +1,288 @@
+
+
+.work-sans-fonts {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: 1.5rem;
+}
+
+/* shared Styles */
+.display-flex, .teams{
+    display: flex;
+}
+/* text color dark 03 */
+.text-gray{
+    color: #727272;
+}
+
+.text-praimary{
+    color: #FF900E;
+}
+.btn-primary{
+    color: white;
+    background-color: #FF900E;
+    padding: 20px 25px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    
+}
+main{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+main > section{
+    margin-top: 130px;
+}
+.section-title{
+    font-size: 2.8rem;
+    font-weight: 800;
+}
+
+/* text dark02 */
+.bg-light{
+    background-color: rgba(255, 244, 231, 1);
+}
+/* dark 03 */
+.text-light-gray{
+    color: #727272;
+}
+
+/* header styles */
+
+
+/* navbar related styles */
+.navbar{
+    justify-content:space-between;
+    align-items:center;
+}
+.brand{
+    font-weight: 700;
+    font-size: 3rem;
+}
+.nav-item{
+    
+    list-style: none;
+    margin-right: 30px;
+}
+.nav-link{
+    text-decoration: none;
+    font-weight: 500;
+}
+.navbar, .banner{
+    margin: 0 auto;
+    max-width:1440px;
+}
+/* banner related styles */
+.banner-content{
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.banner-title{
+    font-size: 4rem;
+}
+.banner-image{
+    width: 100%;;
+}
+/* teams and features related styles */
+.teams{
+    align-items: center;
+
+}
+.team-img-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+.our-features{
+    margin-left: 130px;
+    max-width: 530px;
+}
+
+
+#quick-list{
+    font-weight: 500;
+}
+/* feautres related styles here */
+.features-container{
+    width: 0 auto;
+    align-content: center;
+    
+    gap: 145px;
+    place-content: center;
+    justify-content: space-between;
+    
+
+}
+
+#title-border{
+    border-left: 5px solid #FF900E;
+    padding-left: 30px;
+}
+.features-box{
+    
+    border-radius: 8px;
+    padding: 30px;
+    margin: 30px;
+    box-shadow:0 4px 30px rgba(0,0,0,0.06);
+}
+
+.features-box h3{
+    margin: 0;
+    padding: 0px;
+    font-weight: 600;
+    font-size: 20px;
+
+}
+.features-box p{
+    font-size: 1rem;
+    margin-bottom: 0px;
+
+}
+
+.experience-badge{
+    width: 340px;
+    height: 200px;
+    margin-top: -100px;
+    margin-left: -100px;
+    background-color: #FF900E;
+    color: #ffff;
+    text-align: center;
+    align-items: center;
+    align-content: center;
+    border-radius: 8px;
+    
+}
+.experience-badge h2{
+    margin: 0px;
+font-size: 45px;
+}
+
+/* fact-card related sytles */
+.facts-container{
+    display: grid;
+    grid-template-columns:repeat(4, 1fr);
+    justify-content: center;
+    
+    width: 100%;
+    place-items: center;
+   
+}
+
+.fact-card{
+    border: 1px solid #FF900E;
+    border-radius: 8px;
+    width: 240px;
+    height: 240px;
+    text-align: center;
+    align-items: center;
+    justify-content:center;
+    margin-top: 30px;
+}
+.fact-card img{
+    width: 45px;
+    height: 45px;
+    
+}
+.fact-icon{
+    margin-top: 20px;
+}
+.fact-number{
+    font-size: 45px;
+    font-weight: 600;
+    color: #424242;
+    margin-top: 5px;
+    margin-bottom: 10px;
+
+
+}
+.fact-name{
+    font-size: 1.25rem;
+    font-weight:600 ;
+    color: #727272;
+    margin-top: 10px;
+}
+.fact-description{
+    max-width: 540px;
+}
+/* our sponsors lelarted styles */
+
+.sponsor-container {
+    text-align: center;
+    align-content: center;
+    padding-bottom: 0px;
+}
+.sponsor-section{
+    max-width: 540px;
+    margin: 0 auto;
+}
+.sponsor-title{
+    margin-bottom: 0px;
+}
+.our-sponsor{
+    display: grid;
+    grid-template-columns:repeat(5, auto);
+    justify-content: center;
+    width: 100%;
+    gap: 150px;
+    filter: grayscale(100%);
+}
+.sponsor-section p {
+    
+    font-size: 1rem;
+    line-height: 26px;
+    padding-top: 0px;
+    padding-bottom: 30px;
+ 
+}
+.our-sponsor img{
+    width: auto;
+    max-height: 50px;
+}
+/* footer section related styles */
+footer .footer-container {
+    width: 100%;
+    height: 100px;
+    background-color: #FFF4E7;
+    margin: 100px auto;
+    max-width: 1440px;
+    text-align: center;
+    align-content: center;   
+
+}
+
+/* responsive media qurey */
+@media  screen and (max-width:576px) {
+ .navbar, 
+ .nav-link,
+ .teams{
+    flex-direction: column;
+}   
+.brand{
+    font-size: 1.8rem;
+}
+ .team-img-container{
+    grid-template-columns: repeat(1, 1fr);
+    align-items: center;
+   
+}
+.our-features{
+    margin-left: 10px;
+}
+
+}
+
+/* nedium size device */
+
+@media screen and (min-width: 576px) and (max-width:992px) {
+    .teams{
+        flex-direction:column;
+    }
+    .our-features{
+        margin: 50px 20px;
+    }
+}
